@@ -1,7 +1,7 @@
 api:
   replicas: 1
   image:
-    tag: "e9c46eebfd7a3137997f96ed4cee1ff782ffe690"
+    tag: "60adecc88957bb75bb515a69cc877fa8dea7a670"
 frontend:
   image:
-    tag: "e9c46eebfd7a3137997f96ed4cee1ff782ffe690"
+    tag: "60adecc88957bb75bb515a69cc877fa8dea7a670"

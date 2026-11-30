@@ -1,0 +1,27 @@
+api:
+  image:
+    repository: task-tracker-api
+    tag: dev
+  replicas: 2
+  resources:
+    requests:
+      cpu: 50m
+      memory: 64Mi
+    limits:
+      cpu: 250m
+      memory: 256Mi
+
+database:
+  name: tasks
+  user: tasks
+  existingSecret: db-credentials   # Secret created by hand, never stored in Git
+
+postgres:
+  image: postgres:17
+  storage: 1Gi
+
+frontend:
+  image:
+    repository: task-tracker-frontend
+    tag: dev
+  replicas: 1

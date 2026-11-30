@@ -1,6 +1,6 @@
 api:
   image:
-    repository: task-tracker-api
+    repository: ghcr.io/omarkhafagy-git/task-tracker-api
     tag: dev
   replicas: 2
   resources:
@@ -22,6 +22,6 @@ postgres:
 
 frontend:
   image:
-    repository: task-tracker-frontend
+    repository: ghcr.io/omarkhafagy-git/task-tracker-frontend
     tag: dev
   replicas: 1

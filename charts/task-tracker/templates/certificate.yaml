@@ -1,0 +1,14 @@
+{{- if .Values.gateway.enabled }}
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: tasks-tls
+spec:
+  secretName: tasks-tls
+  dnsNames:
+    - {{ .Values.gateway.host }}
+  issuerRef:
+    name: {{ .Values.gateway.issuer }}
+    kind: ClusterIssuer
+    group: cert-manager.io
+{{- end }}

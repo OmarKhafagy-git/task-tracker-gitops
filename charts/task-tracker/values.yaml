@@ -25,3 +25,9 @@ frontend:
     repository: ghcr.io/omarkhafagy-git/task-tracker-frontend
     tag: dev
   replicas: 1
+
+gateway:
+  enabled: false
+  className: cloud-provider-kind
+  host: tasks.local
+  issuer: local-ca-issuer  

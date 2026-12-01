@@ -1,5 +1,5 @@
 api:
-  replicas: 1
+  replicas: 0
   image:
     tag: "dfbef0911325492469f577cfe161fccc70ac76ae"
 frontend:

@@ -13,6 +13,9 @@ spec:
       valuesObject:
         grafana:
           defaultDashboardsTimezone: browser
+          sidecar:
+            dashboards:
+              searchNamespace: ALL
         prometheus:
           prometheusSpec:
             retention: 2d

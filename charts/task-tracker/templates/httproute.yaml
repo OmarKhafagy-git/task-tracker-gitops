@@ -25,6 +25,8 @@ spec:
         - name: frontend
           port: 8080
 ---
+{{- if .Values.gateway.httpsRedirect }}
+---
 apiVersion: gateway.networking.k8s.io/v1
 kind: HTTPRoute
 metadata:
@@ -41,4 +43,5 @@ spec:
           requestRedirect:
             scheme: https
             statusCode: 301
+{{- end }}
 {{- end }}

@@ -30,4 +30,5 @@ gateway:
   enabled: false
   className: cloud-provider-kind
   host: tasks.local
-  issuer: local-ca-issuer  
+  issuer: local-ca-issuer
+  httpsRedirect: true

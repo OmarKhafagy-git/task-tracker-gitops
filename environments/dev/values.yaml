@@ -1,10 +1,10 @@
 api:
   replicas: 1
   image:
-    tag: "dfbef0911325492469f577cfe161fccc70ac76ae"
+    tag: "36bca5c6deed6d5a15cc581c89f89e204ef83c92"
 frontend:
   image:
-    tag: "dfbef0911325492469f577cfe161fccc70ac76ae"
+    tag: "36bca5c6deed6d5a15cc581c89f89e204ef83c92"
 database:
   sealedPassword: "AgCK734kHRWaL7twQ3zF4RIxvnynPZM31+ERkJAxUoE8KQ7gVAQg+p1XUfEE/GdSAS9Jo0rYmQGLK9qDFBhLqSvVbpQGQdH0+0cIIML3qEnoZtUVMvePTOxC9qkFlBLJahBdQdmK1753Wzxog6mVuTt/65QeKpnEdXpC8+SLhJPC0+qcE8BzDPcHxvOt8P0R9OZ/Nud6sm/iGnmUsjeJj5y8pDdddD68YQSCROX+j/kJNNY5LOI9TJ8orIFcY/W9xjFRyj9ZJkz7iDQzyz2DeyO9aBT56JnSBZwze01QQEKBCN9wd3x9sek7oEzMhcLFY0P/+Ki9zW7Y5BDVdpTnUwiy9Q1aLjTJ6SfpvpfmM9cMahPvF4JqkMfzHCdalDm4+tpBXzK9wXwwvVOMaXw4+QjODI3sF2DCQ0EhOTykL58UtcoYfYgmQ3cFERxIF0G34D854AHMyYsSxVFgdDWD1cJ9T+R0I4gjraAq0fvgyqawBrzKMju7BbWeN305CBJMeipEQr6wurJYxg9/UjnIUE4rwaczgpgZv+sLc8/T7HgIGLMKCslf82D6+sUHmECSbIOBaFbCHigtQ1dl911FSsidSJVIJyL0GRuqG+k6fBTguKmXyA93adQCSwyDWi4KGgj06eaAu0iibbgXTEMENHxZgC6xGqno5BtMh4rGYsx16/agV6nVNrxKQcGWvWp/0KcLA1HLwjB9lkmLY6V2atquhpfKvp+VLmU="    
 gateway:
